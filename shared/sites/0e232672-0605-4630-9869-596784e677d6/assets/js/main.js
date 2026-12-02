@@ -25,7 +25,7 @@
       document.addEventListener('click', function (e) {
         if (links.classList.contains('open') && !links.contains(e.target) && !toggle.contains(e.target)) closeMenu();
       });
-      window.addEventListener('resize', function () { if (window.innerWidth > 980) closeMenu(); });
+      window.addEventListener('resize', function () { if (window.innerWidth > 1100) closeMenu(); });
     }
 
     // ── Ombra navbar + voce attiva ──
