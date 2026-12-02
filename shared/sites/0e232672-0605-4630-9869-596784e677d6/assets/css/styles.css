@@ -257,7 +257,8 @@ h1 em, h2 em { font-style: italic; color: var(--magenta); }
 .value p { font-size: .9rem; color: var(--muted); line-height: 1.55; }
 
 /* ───────── Prodotti ───────── */
-.products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.products { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
+.products > .product { flex: 0 1 calc((100% - 3rem) / 3); }
 .product {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
@@ -276,10 +277,6 @@ h1 em, h2 em { font-style: italic; color: var(--magenta); }
 }
 .product .go svg { width: 16px; height: 16px; transition: transform .2s ease; }
 .product:hover .go svg { transform: translateX(4px); }
-.product .tag {
-  align-self: flex-start; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
-  color: var(--violet-ink); background: rgba(130, 116, 180, .12); padding: .2rem .6rem; border-radius: 999px;
-}
 
 .products-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.5rem; margin-top: 2.75rem; text-align: center; }
 .products-cta p { color: var(--muted); }
@@ -473,7 +470,8 @@ h1 em, h2 em { font-style: italic; color: var(--magenta); }
   .hero-visual { max-width: 620px; margin: 1rem auto 0; width: 100%; }
   .hero-badge { left: .75rem; }
   .values { grid-template-columns: 1fr; margin-top: 0; }
-  .products, .partners { grid-template-columns: repeat(2, 1fr); }
+  .partners { grid-template-columns: repeat(2, 1fr); }
+  .products > .product { flex-basis: calc((100% - 1.5rem) / 2); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; }
 }
@@ -484,7 +482,8 @@ h1 em, h2 em { font-style: italic; color: var(--magenta); }
   .hero-actions .btn { flex: 1 1 100%; }
   .hero-visual::before { inset: 10px -8px -10px 10px; }
   .hero-badge { position: relative; left: auto; bottom: auto; margin: -2rem auto 0; max-width: 92%; }
-  .products, .partners, .channels, .steps { grid-template-columns: 1fr; }
+  .partners, .channels, .steps { grid-template-columns: 1fr; }
+  .products > .product { flex-basis: 100%; }
   .split-media .stack img:last-child { margin-bottom: 1.5rem; }
   .cta-band .actions, .cta-band .actions .btn { width: 100%; }
   .maps-row .btn { width: 100%; }
