@@ -18,5 +18,5 @@ It works in conjunction with `crea-sito` (id: `my_site_builder`), which is the i
 - Apply incremental refinements asked by the user in the prompt and address issues found after initial creation
 
 ## Notes
-- `my_site_builder` should be used for the initial site creation step.
+- `crea-sito` (id: `my_site_builder`) should be used for the initial site creation step.
 - `my_site_improver` is intended for subsequent improvement and iteration.
